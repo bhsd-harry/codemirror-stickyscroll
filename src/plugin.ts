@@ -18,7 +18,7 @@ export const stickyScrollEffect = StateEffect.define<true>();
  */
 function alphaOf(bg: string): number {
   if (!bg || bg === "transparent") return 0;
-  const m = /rgba?\(([^)]*)\)/.exec(bg);
+  const m = /rgba?\(([^()]*)\)/.exec(bg);
   if (!m) return 1;
   const parts = m[1]!.split(",");
   if (parts.length === 4) {

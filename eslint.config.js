@@ -1,7 +1,8 @@
-import config, {browserES10, getOxlintConfig} from '@bhsd/code-standard';
+import config, {browserES10, reDoS, getOxlintConfig} from '@bhsd/code-standard';
 
 const oxlintConfig = getOxlintConfig([
 	...config,
+	...reDoS,
 	browserES10,
 	{
 		files: ['src/*.ts'],
@@ -33,6 +34,18 @@ const oxlintConfig = getOxlintConfig([
 				2,
 			],
 			'@stylistic/lines-around-comment': 0,
+			'@stylistic/list-style': [
+				2,
+				{
+					overrides: {
+						'{}': {
+							singleLine: {
+								spacing: 'always',
+							},
+						},
+					},
+				},
+			],
 			'@stylistic/max-len': 0,
 			'@stylistic/member-delimiter-style': [
 				2,
@@ -41,10 +54,6 @@ const oxlintConfig = getOxlintConfig([
 						delimiter: 'semi',
 					},
 				},
-			],
-			'@stylistic/object-curly-spacing': [
-				2,
-				'always',
 			],
 			'@stylistic/operator-linebreak': [
 				2,
