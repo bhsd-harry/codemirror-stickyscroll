@@ -4,7 +4,7 @@ import { StateEffect } from "@codemirror/state";
 import { getStickyContext } from "./compute.js";
 import { stickyScrollFacet, type StickyScrollConfig } from "./facet.js";
 import { renderLineCode, type RowCache } from "./render.js";
-import type { StickyLine } from "./types";
+import type { StickyLine } from "./types.js";
 
 export const stickyScrollEffect = StateEffect.define<true>();
 

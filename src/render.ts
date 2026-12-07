@@ -5,7 +5,7 @@ import type { EditorView } from "@codemirror/view";
 import type { NodeType } from "@lezer/common";
 import { highlightTree, type Highlighter, type Tag } from "@lezer/highlight";
 import { syntaxTree } from "@codemirror/language";
-import type { StickyLine } from "./types";
+import type { StickyLine } from "./types.js";
 
 // ---------------------------------------------------------------------------
 // Public types

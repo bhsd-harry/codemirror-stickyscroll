@@ -3,7 +3,7 @@ import { stickyScrollFacet, type StickyScrollOptions } from "./facet.js";
 import { scrollStickyPlugin } from "./plugin.js";
 import { stickyScrollBaseTheme } from "./theme.js";
 
-export type { StickyScrollOptions } from "./facet";
+export type { StickyScrollOptions } from "./facet.js";
 export { defaultExcludeNode } from "./facet.js";
 export { stickyScrollEffect } from "./plugin.js";
 

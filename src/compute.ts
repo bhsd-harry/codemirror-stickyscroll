@@ -2,8 +2,8 @@ import type { EditorState, Line } from "@codemirror/state";
 import type { EditorView } from "@codemirror/view";
 import type { SyntaxNode, Tree } from "@lezer/common";
 import { ensureSyntaxTree, foldNodeProp, foldService, language, syntaxTree } from "@codemirror/language";
-import type { StickyScrollConfig } from "./facet";
-import type { StickyLine } from "./types";
+import type { StickyScrollConfig } from "./facet.js";
+import type { StickyLine } from "./types.js";
 
 /**
  * Milliseconds of synchronous parse work we are allowed to spend per sticky
