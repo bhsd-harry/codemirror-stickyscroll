@@ -1,10 +1,9 @@
 import type { Language } from "@codemirror/language";
-import { highlightingFor, language } from "@codemirror/language";
+import { highlightingFor, language, syntaxTree } from "@codemirror/language";
 import type { EditorState } from "@codemirror/state";
 import type { EditorView } from "@codemirror/view";
 import type { NodeType } from "@lezer/common";
 import { highlightTree, type Highlighter, type Tag } from "@lezer/highlight";
-import { syntaxTree } from "@codemirror/language";
 import type { StickyLine } from "./types.js";
 
 // ---------------------------------------------------------------------------
